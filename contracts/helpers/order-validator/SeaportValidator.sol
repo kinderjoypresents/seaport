@@ -441,7 +441,6 @@ contract SeaportValidator is
                 ContractOffererIssue.InvalidContractOfferer.parseInt()
             );
         }
-
         return errorsAndWarnings;
     }
 
